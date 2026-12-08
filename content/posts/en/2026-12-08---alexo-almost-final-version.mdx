@@ -1,0 +1,124 @@
+---
+title: 'Alexo, the (almost) final version'
+date: '2026-12-08T12:00:00.000Z'
+template: 'post'
+draft: false
+slug: '/alexo-almost-final-version'
+description: 'After a lot of back and forth, Alexo reached what I believe is its
+final version. The tags got game stickers, the admin panel was redone, and it
+now lives on top of my monitor.'
+---
+
+In the [first post](/en/alexo) I ended by saying Alexo is never finished. I
+still think so. But after a lot of back and forth, I got to a version I believe
+is the final one, or at least pretty close to it.
+
+I want to show how I use Alexo day to day and what changed since then. The tags
+got stickers, and the admin panel was restyled from top to bottom and picked up
+a few new features.
+
+These days it sits on top of my monitor. Behind the screen, the tag slots into a
+holder I made on the 3D printer.
+
+![Alexo on top of the monitor and, behind it, the tag in its holder](/media/alexo-pt-2/ao-vivo.jpg 'Alexo today | 400')
+
+### Tags
+
+The tags look gorgeous! ✨
+
+In the first post they were white circles with the album name handwritten on
+them. Now each one has the game's logo.
+
+![The tags with the game stickers](/media/alexo-pt-2/tags.jpg 'The new tags | 640')
+
+On the admin's music tab, every registered tag got a "Personalizar" (customize)
+button. It works like changing a profile picture: I pick the image, drag and
+zoom until it fits inside a 25 mm circle, which is the size of the tag, and
+save.
+
+Then the "Adesivos" (stickers) button lays out the sheet to print. There's a
+mode for 5×7.5 cm sticker paper, with six stickers per sheet. They come out at
+24 mm instead of 25, so there's room for the scissors between them and the
+sticker doesn't hang over the edge of the tag.
+
+The only tag without a game is the Mix one, which got icons from several games,
+just like the mix I wanted it to play.
+
+### Dashboard
+
+The admin got a nostalgic look, and each page became a tab in the same window:
+home, gallery, music and prints.
+
+![The admin's home tab](/media/alexo-pt-2/admin.png 'The dashboard | 640')
+
+The home tab is the dashboard. At the top are the numbers: how many photos are
+in the gallery, how many albums, tracks and tags. Right below, the hardware
+state (whether the NFC reader is on, which tag was touched last, whether the
+player is connected) and what's playing right now.
+
+Then come the services, each with a button to stop and one to restart. The
+backend is the only one that just restarts. If I stopped it from there, the page
+with the button would go down with it, and only ssh would bring it back.
+
+At the bottom I can restart or shut down the Pi. Shutting down from there beats
+pulling the cable. The Pi is always writing something to the SD card, and if the
+power drops in the middle of a write, the card can get corrupted. With the
+button, it finishes writing before it turns off.
+
+### Gallery
+
+This is where the photos on Alexo's screen come from. From this tab I upload new
+images, change the order with the up and down buttons, and remove what I don't
+want anymore.
+
+![The admin's gallery tab, with the photos blurred](/media/alexo-pt-2/gallery.png 'The gallery | 640')
+
+I can send photos straight from my phone, even the 50 MP ones. The Pi scales the
+image down without running out of memory and respects the orientation, so a
+photo taken upright doesn't show up sideways. I can also send several at once,
+and if one fails, it tells me which one and why.
+
+### Music
+
+The music tab is still where I register tags: I touch the tag to the reader, its
+code shows up right away, I pick the album and click register. The difference is
+that every tag in the list now shows a thumbnail of its sticker next to the
+album name, which makes it much easier to tell which is which.
+
+![The admin's music tab](/media/alexo-pt-2/music.png 'The music tab | 640')
+
+The player sits below. I can play any album, or a specific track, without
+touching a tag at all, and it has the usual buttons: previous, pause, play,
+next, stop and volume. Since Alexo has no buttons of its own, this player ends
+up being its remote control.
+
+### Prints
+
+Before, to take a screenshot of Alexo I had to ssh into the Pi, run `scrot` and
+then copy the file over to my PC.
+
+Now there's a button on the dashboard that does it. It shows what the screen is
+displaying at that moment and, if it looks good, a second click saves the
+screenshot on the Pi.
+
+The saved screenshots live in this tab, grouped by month. Each one has the date,
+the size and a field where I can write a note.
+
+![The admin's prints tab](/media/alexo-pt-2/prints.png 'The prints | 640')
+
+I imported some old screenshots too, and the tab turned into a history of how
+the screen changed. The ones from April 2025 are still the original layout, at
+708×480, with the greeting, three time zones and the weather forecast in a
+single window.
+
+### What now?
+
+Between those April 2025 screenshots and Alexo on top of the monitor, a lot has
+changed. That's why I call this the final version with some reservation. I'm the
+one who said it's never finished, and I wouldn't be surprised if another tab
+shows up in this admin a few months from now.
+
+But for now it does everything I wanted. I slot the tag in and the music plays.
+The rest I handle from the admin.
+
+The code is still at [ggdaltoso/alexo](https://github.com/ggdaltoso/alexo).
