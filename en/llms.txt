@@ -12,6 +12,7 @@ Contact: email: ggdaltoso@gmail.com, Bluesky: https://bsky.app/profile/ggdaltoso
 
 ## Articles
 
+- [Alexo, the (almost) final version](https://ggdaltoso.dev/en/alexo-almost-final-version): After a lot of back and forth, Alexo reached what I believe is its final version. The tags got game stickers, the admin panel was redone, and it now lives on top of my monitor. (December 8, 2026)
 - [Making a GBA game](https://ggdaltoso.dev/en/making-a-gba-game): I got back into the Game Boy Advance as an adult and, as you might expect, decided to make my own game. From my first GBA at 14 to my first Hello World running on an emulator. (October 14, 2026)
 - [Alexo](https://ggdaltoso.dev/en/alexo): Alexo is a device I built on a Raspberry Pi Zero. On a 3.5 inch screen it shows my photos, the time, the weather and the exchange rates, and now it plays music from an NFC tag too. (September 25, 2026)
 - [Why I do things my own way on the internet](https://ggdaltoso.dev/en/my-own-way-on-the-internet): Homelab, React95, Windows 95 fonts, fun is the key. I realized all of it is the same impulse of making the internet my way, with my own face on it, without depending on whoever already decided what it should look like. (July 20, 2026)
